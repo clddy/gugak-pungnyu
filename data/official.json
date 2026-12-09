@@ -1,7 +1,7 @@
 {
- "collectedAt": "2026-12-08 03:20",
+ "collectedAt": "2026-12-09 09:49",
  "sourceCount": 13,
- "okCount": 13,
+ "okCount": 12,
  "sources": [
   {
    "id": "artmore",
@@ -9,7 +9,7 @@
    "layer": "A",
    "poll": "daily",
    "ok": true,
-   "raw": 0,
+   "raw": 1,
    "kept": 0
   },
   {
@@ -54,7 +54,7 @@
    "layer": "B",
    "poll": "weekly",
    "ok": true,
-   "raw": 20,
+   "skipped": true,
    "kept": 0
   },
   {
@@ -72,7 +72,7 @@
    "layer": "B",
    "poll": "weekly",
    "ok": true,
-   "raw": 10,
+   "skipped": true,
    "kept": 0
   },
   {
@@ -90,7 +90,7 @@
    "layer": "B",
    "poll": "weekly",
    "ok": true,
-   "raw": 18,
+   "skipped": true,
    "kept": 0
   },
   {
@@ -99,7 +99,7 @@
    "layer": "D",
    "poll": "weekly",
    "ok": true,
-   "raw": 10,
+   "skipped": true,
    "kept": 0
   },
   {
@@ -108,7 +108,7 @@
    "layer": "D",
    "poll": "weekly",
    "ok": true,
-   "raw": 10,
+   "skipped": true,
    "kept": 0
   },
   {
@@ -116,9 +116,8 @@
    "name": "전주시(시립예술단)",
    "layer": "D",
    "poll": "weekly",
-   "ok": true,
-   "skipped": true,
-   "kept": 0
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.jeonju.go.kr', port=443): Max retries exceeded with url: /index.9is?contentUid=ff808081899"
   }
  ],
  "items": []
